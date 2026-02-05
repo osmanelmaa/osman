@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from 'react';
 import { SiLinux, SiJavascript, SiCss3, SiTailwindcss, SiMongodb, SiReact, SiNodedotjs, SiApache } from 'react-icons/si';
-import Snowfall from 'react-snowfall';
 export default function Home() {
   const [mousePosition, setMousePosition] = useState({ x: 50, y: 50 });
   const [gradientPosition, setGradientPosition] = useState({ x: 50, y: 50 });
@@ -100,22 +99,6 @@ export default function Home() {
             <SiNodedotjs />
           </div>
         </div>
-        {/* Happy New Year Background Banner */}
-        <div className="new-year-banner">
-          <div className="new-year-text">
-            ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨
-          </div>
-          <div className="new-year-text">
-            ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨
-          </div>
-          <div className="new-year-text">
-            ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨
-          </div>
-          <div className="new-year-text">
-            ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨ HAPPY NEW YEAR ✨
-          </div>
-        </div>
-     
           <main className="main">
             <div className="content-wrapper">
               <h1 className="title">
@@ -179,19 +162,6 @@ export default function Home() {
           </div>
       </main>
     </div>
-      <Snowfall 
-        color="white"
-        snowflakeCount={200}
-        style={{ 
-          position: 'fixed',
-          top: 0,
-          left: 0,
-          width: '100%',
-          height: '100%',
-          pointerEvents: 'none',
-          zIndex: 50,
-        }} 
-      />
     </>
   );
 }
